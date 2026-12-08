@@ -1,6 +1,6 @@
 # TeqCMS promotion site
 
-A minimal TeqCMS host serving one English Markdown publication as HTML and as raw Markdown.
+A minimal TeqCMS host serving four English Markdown publications as HTML and as raw Markdown.
 
 ## Run locally
 
@@ -17,6 +17,8 @@ The server listens on port 3000. In another terminal, check the two representati
 ```sh
 curl -i -H 'Accept: text/html' http://localhost:3000/
 curl -i http://localhost:3000/index.md
+curl -i -H 'Accept: text/html' http://localhost:3000/how-it-works
+curl -i http://localhost:3000/how-it-works.md
 ```
 
 Configuration can be supplied through `.env` or environment variables. The example config selects English, Nunjucks, HTTP on `0.0.0.0:3000`, and disables the optional agent message endpoint. `TEQ_CMS__BASE_URL` is required and the example sets it to `http://localhost:3000` for local use. For deployment, set it to the actual public HTTPS origin without a path.

@@ -5,10 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ publication.metadata.title }}</title>
   <meta name="description" content="{{ publication.metadata.description }}">
+  <link rel="canonical" href="{{ canonicalUrl }}">
+  {% if markdownAlternateUrl %}<link rel="alternate" type="text/markdown" href="{{ markdownAlternateUrl }}">{% endif %}
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ publication.metadata.title }}">
+  <meta property="og:description" content="{{ publication.metadata.description }}">
+  <meta property="og:url" content="{{ canonicalUrl }}">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{ publication.metadata.title }}">
+  <meta name="twitter:description" content="{{ publication.metadata.description }}">
 </head>
 <body>
+  <nav aria-label="Main navigation">
+    <a href="/">Home</a>
+    <a href="/how-it-works">How it works</a>
+    <a href="/proof">Proof</a>
+    <a href="/get-started">Get started</a>
+  </nav>
   <main>
-    <h1>{{ publication.metadata.title }}</h1>
     <article>{{ publication.html | safe }}</article>
   </main>
 </body>

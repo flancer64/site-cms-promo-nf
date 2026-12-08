@@ -10,6 +10,7 @@ This level holds the project's architecture declarations.
 
 ## Level Map
 
+- `information.md` — publication responsibilities, navigation, and common source model.
 - `overview.md` — current architecture overview and constraints.
 - `AGENTS.md` — local navigation and boundary.
 
