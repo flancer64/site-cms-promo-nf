@@ -48,7 +48,7 @@
     </button>
   </header>
   <main id="content" class="page-main{% if publication.metadata.title == 'Web development without a web developer' %} page-home{% elif publication.metadata.title == 'How it works' %} page-how{% elif publication.metadata.title == 'Proof' %} page-proof{% elif publication.metadata.title == 'Get started' %} page-offer{% endif %}">
-    <div class="page-kicker"><span class="kicker-dot"></span> {{ publication.metadata.title }}</div>
+    {% if publication.metadata.title != 'Web development without a web developer' %}<div class="page-kicker"><span class="kicker-dot"></span> {{ publication.metadata.title }}</div>{% endif %}
     <article class="publication{% if publication.metadata.title == 'Web development without a web developer' %} home-publication{% endif %}">
       {% if publication.metadata.title == 'Web development without a web developer' %}
       <div class="hero-diagram" aria-label="A simple illustration of an idea becoming a published website">

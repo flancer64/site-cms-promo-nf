@@ -5,13 +5,17 @@ date: 2026-12-08
 ---
 # Web development without a web developer
 
-Your website should be able to grow as your ideas change. With an AI agent, you can describe routine updates, review its work and choose what gets published.
+Describe website updates to an AI agent, review its work and choose what gets published.
 
-## A paid pilot, clearly priced
+## A paid pilot
 
-For the first three customers, an initial one-page website and connected environment costs **€100** (planned standard price €200). The pilot is accepted when you independently ask AI for a change and see it published. Third-party charges are separate.
+**€100**
+
+An initial one-page website and connected environment for the first three customers. Planned standard price: €200.
 
 [See the pilot terms and get in touch](/get-started)
+
+Acceptance means independently asking AI for a change and seeing it published. Third-party charges are separate.
 
 ## Keep ownership as you grow
 
