@@ -7,6 +7,12 @@ date: 2026-12-08
 
 SIA F. Lancer offers a paid setup pilot for people who already work with AI and want to evolve a small website through conversation. The service establishes a starting point under your control, so routine changes need not depend on a web developer.
 
+## Start with a conversation
+
+[Email Alex Gusev at SIA F. Lancer to discuss the €100 pilot](mailto:alex@flancer64.com?subject=Website%20setup%20pilot)
+
+Include a short description of your website and the AI tools you use. We can confirm the fit, account requirements, payment arrangements and tax treatment before work begins.
+
 ## What you receive
 
 - An initial public one-page website.
@@ -22,9 +28,5 @@ The introductory pilot price is **€100 for the first three customers**. The pl
 You provide the information for the initial page, the necessary accounts and permissions, and access to a compatible AI agent. You remain responsible for reviewing changes, controlling access and checking what is published. Third-party AI, hosting and domain charges are separate.
 
 Bespoke visual design, extensive content creation, prolonged training and mandatory maintenance are not included. Further help can be agreed separately and is optional.
-
-## Contact
-
-To discuss or order the pilot, email [Alex Gusev at SIA F. Lancer](mailto:alex@flancer64.com?subject=Website%20setup%20pilot) with a short description of your website and the AI tools you use. We can confirm the fit, account requirements, payment arrangements and tax treatment before work begins.
 
 Read [how it works](/how-it-works) and [inspect the evidence](/proof).

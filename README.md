@@ -2,6 +2,8 @@
 
 A minimal TeqCMS host serving four English Markdown publications as HTML and as raw Markdown.
 
+The HTML presentation follows the system's light or dark theme by default. Visitors can choose a theme with the page control; their choice is remembered in the browser. The publications, navigation, and contact links remain available without JavaScript.
+
 ## Run locally
 
 Use Node.js 24 and npm:

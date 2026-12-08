@@ -3,10 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ publication.metadata.title }}</title>
+  <meta name="color-scheme" content="light dark">
+  <title>{{ publication.metadata.title }} · SIA F. Lancer</title>
   <meta name="description" content="{{ publication.metadata.description }}">
   <link rel="canonical" href="{{ canonicalUrl }}">
   {% if markdownAlternateUrl %}<link rel="alternate" type="text/markdown" href="{{ markdownAlternateUrl }}">{% endif %}
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/assets/teqfw-mark.png" type="image/png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('site-theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.dataset.theme = savedTheme;
+    } catch (error) {
+      console.info('Theme preference is unavailable; using the system setting.', error);
+    }
+  </script>
+  <script src="/assets/site.js" defer></script>
   <meta property="og:type" content="website">
   <meta property="og:title" content="{{ publication.metadata.title }}">
   <meta property="og:description" content="{{ publication.metadata.description }}">
@@ -16,14 +29,47 @@
   <meta name="twitter:description" content="{{ publication.metadata.description }}">
 </head>
 <body>
-  <nav aria-label="Main navigation">
-    <a href="/">Home</a>
-    <a href="/how-it-works">How it works</a>
-    <a href="/proof">Proof</a>
-    <a href="/get-started">Get started</a>
-  </nav>
-  <main>
-    <article>{{ publication.html | safe }}</article>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="SIA F. Lancer home">
+      <img src="/assets/teqfw-mark.png" alt="" width="42" height="42">
+      <span class="brand-copy"><strong>SIA F. Lancer</strong><small>Websites that keep growing</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="/"{% if publication.metadata.title == 'Web development without a web developer' %} aria-current="page"{% endif %}>Home</a>
+      <a href="/how-it-works"{% if publication.metadata.title == 'How it works' %} aria-current="page"{% endif %}>How it works</a>
+      <a href="/proof"{% if publication.metadata.title == 'Proof' %} aria-current="page"{% endif %}>Proof</a>
+      <a class="nav-cta" href="/get-started"{% if publication.metadata.title == 'Get started' %} aria-current="page"{% endif %}>Get started <span aria-hidden="true">↗</span></a>
+    </nav>
+    <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" title="Switch theme" hidden>
+      <svg class="icon-sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+      <svg class="icon-moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5a8.6 8.6 0 1 0 12 12Z"/></svg>
+      <span class="theme-label">Theme</span>
+    </button>
+  </header>
+  <main id="content" class="page-main{% if publication.metadata.title == 'Web development without a web developer' %} page-home{% elif publication.metadata.title == 'How it works' %} page-how{% elif publication.metadata.title == 'Proof' %} page-proof{% elif publication.metadata.title == 'Get started' %} page-offer{% endif %}">
+    <div class="page-kicker"><span class="kicker-dot"></span> {{ publication.metadata.title }}</div>
+    <article class="publication{% if publication.metadata.title == 'Web development without a web developer' %} home-publication{% endif %}">
+      {% if publication.metadata.title == 'Web development without a web developer' %}
+      <div class="hero-diagram" aria-label="A simple illustration of an idea becoming a published website">
+        <div class="diagram-label">A small idea, made real</div>
+        <div class="flow-step flow-idea"><span class="step-icon" aria-hidden="true">✳</span><span><b>Your intent</b><small>“Make it clearer”</small></span></div>
+        <div class="flow-link" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="flow-step flow-ai"><span class="step-icon" aria-hidden="true">✦</span><span><b>Work with AI</b><small>Review together</small></span></div>
+        <div class="flow-link" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="flow-step flow-site"><span class="step-icon" aria-hidden="true">↗</span><span><b>Published site</b><small>On your own terms</small></span></div>
+        <div class="diagram-foot"><span class="pulse-dot"></span> Your direction. Your decision.</div>
+        <span class="diagram-spark spark-one" aria-hidden="true">✳</span>
+        <span class="diagram-spark spark-two" aria-hidden="true">✦</span>
+      </div>
+      {% endif %}
+      {{ publication.html | safe }}
+    </article>
   </main>
+  <footer class="site-footer">
+    <span>Independent by design.</span>
+    <a href="/get-started">Explore the €100 pilot <span aria-hidden="true">↗</span></a>
+    <span>© SIA F. Lancer</span>
+  </footer>
 </body>
 </html>
