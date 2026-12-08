@@ -1,0 +1,41 @@
+{
+  "name": "site-cms-promo-nf",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "teq web:start",
+    "generate": "teq cms:generate"
+  },
+  "dependencies": {
+    "@flancer32/teq-cms": "0.11.0",
+    "@flancer32/teq-tmpl": "0.7.0",
+    "@teqfw/cli": "2.5.2",
+    "@teqfw/web": "2.2.3",
+    "nunjucks": "3.2.4"
+  },
+  "teqfw": {
+    "fw": {
+      "cli": {
+        "command": {
+          "default": "web:start"
+        },
+        "container": {
+          "configurator": "./bootstrap/di-config.mjs"
+        }
+      },
+      "di": {
+        "namespaces": [
+          {
+            "ext": ".mjs",
+            "path": "./src",
+            "prefix": "Host_"
+          }
+        ]
+      }
+    }
+  }
+}

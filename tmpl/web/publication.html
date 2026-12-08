@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="{{ publication.locale or 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ publication.metadata.title }}</title>
+  <meta name="description" content="{{ publication.metadata.description }}">
+</head>
+<body>
+  <main>
+    <h1>{{ publication.metadata.title }}</h1>
+    <article>{{ publication.html | safe }}</article>
+  </main>
+</body>
+</html>
