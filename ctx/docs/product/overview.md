@@ -8,9 +8,11 @@
 
 Web development without a web developer enables people to create, publish, and continually evolve their own small websites through dialogue with AI, without a web developer for routine evolution. A Living Intent is the person's evolving intention for their website. The person originates it, clarifies it with an AI agent, and retains authority over decisions, permissions, acceptance, and responsibility. The agent turns the intent into changes to the site and its durable cognitive context.
 
-The audience includes people who want to independently develop their own site and prospective customers seeking help with initial setup. The value is a connected, ready-to-use environment and the ability to evolve the site independently; human oversight remains essential.
+The audience is nontechnical people accustomed to solving problems through dialogue with AI who want long-term control over their own site. The value is independence from a web developer in routine evolution and from tool providers, including AI providers, publication systems, and hosting platforms. Human oversight remains essential.
 
 ## Primary scenario and offer
+
+The commercial offer is to create a ready-to-use independent working environment under the customer's control, enabling the customer to develop their own site through dialogue with AI. The audience's willingness to pay for this independence is a commercial hypothesis, not an established fact.
 
 The person discusses the intended website with an AI chat or agent and establishes a connected working environment with version-controlled project materials, hosting, authorized agent access, and compatible publication configuration. Initial setup, including an initial website, is a distinct service that may be paid. Once the environment works, the person expresses subsequent wishes in natural language; the agent interprets them, updates context, content, design, or implementation as appropriate, and publishes accepted changes. The person verifies the public result and continues the dialogue as the intent evolves. Routine evolution does not require the service provider's ongoing participation.
 
