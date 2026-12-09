@@ -31,7 +31,9 @@ Use the existing Free combined service connected to this repository's `main` bra
 
 ## Access logs
 
-The host enables HTTP access logging and selects the standard JSON formatter for console records. Northflank collects these records without additional services. Filter runtime logs for `http.access` or source `TeqFw_Web_Back_AccessLog` and parse each line as JSON. The structured data includes path, method, status, client IP, User-Agent, Referer, response content type, size, duration and completion outcome. IP and User-Agent support approximate grouping, not unique human identification. The logs exclude query strings from paths; do not share raw IPs publicly.
+The host enables HTTP access logging and selects its own console formatter. Northflank collects these records without additional services. Filter runtime logs for `"event":"access"` and parse the application payload of each matching line as JSON. Other records use the standard single-line Text Formatter.
+
+Access records contain `event`, `time` (UTC request start, second precision), `ip`, `method`, `path`, `status`, `ua` (full User-Agent), `ref` (Referer), `type` (media type without parameters), `bytes` (response body bytes accepted by the server API), and `ms` (rounded elapsed milliseconds). `outcome` is omitted for normally finished responses and retained otherwise. Missing metadata is null where supplied as null by the server. Static assets remain included. IP and User-Agent support approximate grouping, not unique human identification. The logs exclude query strings from paths; do not share raw IPs publicly.
 
 The Northflank Docker image explicitly enables `HOST_TRUST_NORTHFLANK_INGRESS=true`, trusting the public ingress to overwrite `X-Envoy-External-Address`. This is appropriate only with a trusted internal network; direct or local deployments must leave it false. Missing or invalid forwarded addresses fall back to the socket peer. The header may identify an upstream proxy rather than an end user.
 
