@@ -14,6 +14,8 @@ cp .env.example .env
 npm start
 ```
 
+Before starting the server, `npm start` runs `npm run generate` (`teq cms:generate`) to regenerate `web/robots.txt`, `web/llms.txt`, and `web/sitemap.xml` from the current publications and configured `TEQ_CMS__BASE_URL`. The generated files are not tracked in Git. Generation failure prevents server startup.
+
 The server listens on port 3000. In another terminal, check the two representations:
 
 ```sh
@@ -27,7 +29,7 @@ Configuration can be supplied through `.env` or environment variables. The examp
 
 ## Northflank
 
-Use the existing Free combined service connected to this repository's `main` branch, with CI/CD enabled, one instance, and public HTTP port 3000. Northflank terminates HTTPS. Set `TEQ_CMS__BASE_URL` in the service environment to its actual public HTTPS origin. A push to `main` triggers the configured build and deployment from the Dockerfile. Confirm the build and running instance in the service dashboard, then request `/` with `Accept: text/html` and `/index.md` over HTTPS. Confirm the plan and usage in the dashboard.
+Use the existing Free combined service connected to this repository's `main` branch, with CI/CD enabled, one instance, and public HTTP port 3000. Northflank terminates HTTPS. Set `TEQ_CMS__BASE_URL` in the service environment to its actual public HTTPS origin. A push to `main` triggers the configured build and deployment from the Dockerfile. Confirm the build and running instance in the service dashboard, then request `/` with `Accept: text/html` and `/index.md` over HTTPS. Also verify `/robots.txt`, `/llms.txt`, and `/sitemap.xml` over HTTPS: each must return 200 and list the configured public origin where applicable. The sitemap uses the CMS default HTML representation; `llms.txt` lists Markdown URLs. Confirm the plan and usage in the dashboard.
 
 ## Access logs
 

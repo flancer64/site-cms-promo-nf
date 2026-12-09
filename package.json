@@ -7,6 +7,7 @@
     "node": ">=24"
   },
   "scripts": {
+    "prestart": "npm run generate",
     "start": "teq web:start",
     "generate": "teq cms:generate"
   },

@@ -1,3 +1,6 @@
 node_modules/
 .env
 package-lock.json
+/web/robots.txt
+/web/llms.txt
+/web/sitemap.xml

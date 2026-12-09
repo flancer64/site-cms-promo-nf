@@ -18,7 +18,7 @@ RUN npm install --omit=dev
 COPY bootstrap/ ./bootstrap/
 COPY src/ ./src/
 COPY tmpl/ ./tmpl/
-COPY web/ ./web/
+COPY --chown=node:node web/ ./web/
 
 USER node
 EXPOSE 3000
