@@ -232,7 +232,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--green); outline
   .home-publication > h2:nth-of-type(2) + p { grid-column: 1; grid-row: 10; }
   .home-publication > h2:nth-of-type(2) + p + p { grid-column: 1; grid-row: 11; }
   .hero-diagram { min-height: 340px; }
-  .flow-ai { margin-left: auto; }
   .publication h1 { font-size: clamp(2.55rem, 10vw, 4rem); }
   .publication h2 { margin-top: 2.6rem; }
   .site-footer { width: calc(100% - 36px); flex-wrap: wrap; padding: 1.2rem 0; }
