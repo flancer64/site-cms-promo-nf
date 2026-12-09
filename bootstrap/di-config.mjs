@@ -10,12 +10,6 @@ export default class Configurator {
     configure({applicationRoot, argv}) {
         void applicationRoot;
         void argv;
-        return {container: {preprocessors: ['Fl32_Cms_Back_Di_Preprocessor}};
-    }
-}
-, 'Host_Di_Preprocessor}};
-    }
-}
-]}};
+        return {container: {preprocessors: ['Fl32_Cms_Back_Di_Preprocessor$', 'Host_Di_Preprocessor$']}};
     }
 }
