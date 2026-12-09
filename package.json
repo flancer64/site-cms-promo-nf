@@ -11,11 +11,12 @@
     "generate": "teq cms:generate"
   },
   "dependencies": {
-    "@flancer32/teq-cms": "0.11.0",
-    "@flancer32/teq-tmpl": "0.7.0",
-    "@teqfw/cli": "2.5.2",
-    "@teqfw/web": "2.2.3",
-    "nunjucks": "3.2.4"
+    "@flancer32/teq-cms": "^0.11.0",
+    "@flancer32/teq-tmpl": "^0.7.0",
+    "@teqfw/cli": "^2.5.2",
+    "@teqfw/log": "^2.2.0",
+    "@teqfw/web": "^2.3.0",
+    "nunjucks": "^3.2.4"
   },
   "teqfw": {
     "fw": {
@@ -25,7 +26,8 @@
         },
         "container": {
           "configurator": "./bootstrap/di-config.mjs"
-        }
+        },
+        "plugin": "Host_Cli_Plugin$"
       },
       "di": {
         "namespaces": [

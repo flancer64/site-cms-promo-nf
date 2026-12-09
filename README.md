@@ -9,7 +9,7 @@ The HTML presentation follows the system's light or dark theme by default. Visit
 Use Node.js 24 and npm:
 
 ```sh
-npm ci
+npm install
 cp .env.example .env
 npm start
 ```
@@ -28,3 +28,11 @@ Configuration can be supplied through `.env` or environment variables. The examp
 ## Northflank
 
 Use the existing Free combined service connected to this repository's `main` branch, with CI/CD enabled, one instance, and public HTTP port 3000. Northflank terminates HTTPS. Set `TEQ_CMS__BASE_URL` in the service environment to its actual public HTTPS origin. A push to `main` triggers the configured build and deployment from the Dockerfile. Confirm the build and running instance in the service dashboard, then request `/` with `Accept: text/html` and `/index.md` over HTTPS. Confirm the plan and usage in the dashboard.
+
+## Access logs
+
+The host enables HTTP access logging and selects the standard JSON formatter for console records. Northflank collects these records without additional services. Filter runtime logs for `http.access` or source `TeqFw_Web_Back_AccessLog` and parse each line as JSON. The structured data includes path, method, status, client IP, User-Agent, Referer, response content type, size, duration and completion outcome. IP and User-Agent support approximate grouping, not unique human identification. The logs exclude query strings from paths; do not share raw IPs publicly.
+
+The Northflank Docker image explicitly enables `HOST_TRUST_NORTHFLANK_INGRESS=true`, trusting the public ingress to overwrite `X-Envoy-External-Address`. This is appropriate only with a trusted internal network; direct or local deployments must leave it false. Missing or invalid forwarded addresses fall back to the socket peer. The header may identify an upstream proxy rather than an end user.
+
+Fresh builds install compatible dependencies using the application `.npmrc`; `package-lock.json` is generated locally by npm and is not versioned. Dependency or startup failures must be investigated rather than suppressed.
