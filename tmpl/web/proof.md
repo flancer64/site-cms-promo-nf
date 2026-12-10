@@ -23,6 +23,8 @@ Git history records changes and their authorship; it does not independently prov
 
 ## Tools used here
 
-The current setup uses Codex for agent work, GitHub for the repository, TeqCMS to publish Markdown as HTML and raw Markdown, and Northflank for hosting and deployment. These are choices for this demonstration, not requirements to use the same providers for your site.
+This site uses Codex for agent work, GitHub for the repository, [TeqCMS](https://cms.teqfw.com/en/) to publish the same Markdown content as web pages and raw Markdown, and Northflank for hosting and deployment. If you want to inspect the publishing technology, see the [TeqCMS source code](https://github.com/flancer32/teq-cms).
+
+These are choices for this demonstration, not requirements to use the same providers for your site.
 
 Want a similar starting point under your own control? [See what the setup pilot includes and how to order](/get-started).
