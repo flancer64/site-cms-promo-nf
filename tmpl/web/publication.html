@@ -45,6 +45,7 @@
     <nav class="site-nav" aria-label="Main navigation">
       <a href="/"{% if publication.metadata.title == 'Web development without a web developer' %} aria-current="page"{% endif %}>Home</a>
       <a href="/how-it-works"{% if publication.metadata.title == 'How it works' %} aria-current="page"{% endif %}>How it works</a>
+      <a href="/in-practice"{% if publication.metadata.title == 'In practice' %} aria-current="page"{% elif canonicalUrl and '/in-practice/' in canonicalUrl %} aria-current="location"{% endif %}>In practice</a>
       <a href="/proof"{% if publication.metadata.title == 'Proof' %} aria-current="page"{% endif %}>Proof</a>
       <a class="nav-cta" href="/get-started"{% if publication.metadata.title == 'Get started' %} aria-current="page"{% endif %}>Get started <span aria-hidden="true">↗</span></a>
     </nav>
@@ -54,8 +55,8 @@
       <span class="theme-label">Theme</span>
     </button>
   </header>
-  <main id="content" class="page-main{% if publication.metadata.title == 'Web development without a web developer' %} page-home{% elif publication.metadata.title == 'How it works' %} page-how{% elif publication.metadata.title == 'Proof' %} page-proof{% elif publication.metadata.title == 'Get started' %} page-offer{% endif %}">
-    {% if publication.metadata.title != 'Web development without a web developer' %}<div class="page-kicker"><span class="kicker-dot"></span> {{ publication.metadata.title }}</div>{% endif %}
+  <main id="content" class="page-main{% if publication.metadata.title == 'Web development without a web developer' %} page-home{% elif publication.metadata.title == 'How it works' %} page-how{% elif publication.metadata.title == 'In practice' %} page-practice-index{% elif canonicalUrl and '/in-practice/' in canonicalUrl %} page-practice-story{% elif publication.metadata.title == 'Proof' %} page-proof{% elif publication.metadata.title == 'Get started' %} page-offer{% endif %}">
+    {% if publication.metadata.title != 'Web development without a web developer' %}<div class="page-kicker"><span class="kicker-dot"></span> {% if canonicalUrl and '/in-practice/' in canonicalUrl %}<a href="/in-practice">In practice</a>{% else %}{{ publication.metadata.title }}{% endif %}</div>{% endif %}
     <article class="publication{% if publication.metadata.title == 'Web development without a web developer' %} home-publication{% endif %}">
       {% if publication.metadata.title == 'Web development without a web developer' %}
       <div class="hero-diagram" aria-label="A simple illustration of an idea becoming a published website">

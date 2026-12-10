@@ -1,14 +1,15 @@
 # Information Architecture
 
 - Path: `ctx/docs/architecture/information.md`
-- Changed: `20261209`
+- Changed: `20261210`
 
-The public demonstration has four complementary publications, progressing from possibility through understanding and evidence to action:
+The public demonstration has complementary sections, progressing from possibility through understanding and evidence to action:
 
 | Publication | Responsibility |
 | --- | --- |
 | Home | Explain the opportunity and customer value in plain language, introduce the paid offer, and link to it. |
 | How it works | Explain human intent, dialogue with AI, durable context, the connected environment, ongoing evolution, and publication. Describe ownership, authorization, human responsibility, practical prerequisites, and limits without tying the concept to a vendor. |
+| In practice | Collect real examples of website evolution through AI dialogue for nontechnical potential customers. Each example uses a compact neutral story, selected authentic excerpts, a result, links to evidence when available, and a contextual platform visual when verified and available. |
 | Proof | Present this public website and its open repository, relevant issues and commits, and the actual tool combination. Distinguish documented evidence from authorial claims; Git history establishes changes, not independent proof of AI authorship of every line. Include operating costs only when verified. Link to results. |
 | Get started | Explain the service deliverable, acceptance, price, payment, customer responsibilities, exclusions, and a usable contact method. |
 

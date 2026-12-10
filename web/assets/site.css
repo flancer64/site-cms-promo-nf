@@ -251,3 +251,29 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--green); outline
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+/* Practice examples share the existing palette and stay compact on small screens. */
+.site-nav a[aria-current="location"] { color: var(--ink); }
+.page-practice-index .publication, .page-practice-story .publication { max-width: 760px; }
+.page-practice-index .publication h1, .page-practice-story .publication h1 { font-size: clamp(2.05rem, 7vw, 3.8rem); line-height: 1.12; overflow-wrap: anywhere; }
+.page-practice-index .publication h2, .page-practice-story .publication h2 { font-size: clamp(1.25rem, 4vw, 1.7rem); margin: 1.7rem 0 .55rem; }
+.page-practice-index .publication h2 { padding: 1rem 1rem .25rem; border: 1px solid var(--line); border-bottom: 0; border-radius: 17px 17px 0 0; background: var(--surface); margin-bottom: 0; }
+.page-practice-index .publication h2 + p,
+.page-practice-index .publication h2 + p + p,
+.page-practice-index .publication h2 + p + p + p { padding: .3rem 1rem; margin: 0; background: var(--surface); border-inline: 1px solid var(--line); }
+.page-practice-index .publication h2 + p + p + p { padding-bottom: 1rem; border-bottom: 1px solid var(--line); border-radius: 0 0 17px 17px; margin-bottom: 1.25rem; }
+.page-practice-index .publication h2 + p, .page-practice-story .publication h1 + p { color: var(--muted); font-size: .86rem; }
+.page-practice-story .publication blockquote { margin: .8rem 0; padding: .8rem 1rem; border: 1px solid var(--line); border-left: 3px solid var(--orange); border-radius: 0 12px 12px 0; background: var(--surface); }
+.page-practice-story .publication blockquote p { margin: 0; font-size: .96rem; }
+.page-practice-story .publication blockquote p + p { margin-top: .35rem; }
+.page-practice-story .publication blockquote strong { color: var(--muted); font-size: .78rem; }
+.page-practice-story .publication h2 + ul { display: block; padding: 0 0 0 1.15rem; list-style: disc; margin: .5rem 0 1rem; }
+.page-practice-story .publication h2 + ul li { min-height: 0; padding: .15rem 0; margin: 0; border: 0; box-shadow: none; background: none; }
+.page-practice-story .publication h2 + ul li::before { display: none; }
+@media (max-width: 900px) {
+  .site-header { flex-wrap: wrap; gap: .7rem 1rem; }
+  .site-nav { order: 3; width: 100%; margin: 0; flex-wrap: wrap; justify-content: flex-start; gap: .25rem .95rem; padding-bottom: .35rem; }
+  .site-nav a { padding-block: .4rem; }
+  .site-nav a[aria-current="page"]::after { bottom: 0; }
+  .brand { margin-right: auto; }
+}

@@ -1,7 +1,7 @@
 ---
 title: Web development without a web developer
 description: Own a website you can evolve through dialogue with AI.
-date: 2026-12-08
+date: 2026-12-10
 ---
 # Web development without a web developer
 
@@ -21,4 +21,4 @@ Acceptance means independently asking AI for a change and seeing it published. T
 
 The initial setup connects your website, your accounts and an AI agent. After handover, you can ask for changes without relying on a web developer for each one. Your project materials and accounts remain under your control, so you can also change service providers or tools as your needs evolve. AI can make mistakes; you decide what to publish and manage access and costs.
 
-Explore [how it works](/how-it-works) and [the evidence behind this site](/proof).
+Explore [how it works](/how-it-works), [real examples in practice](/in-practice), and [the evidence behind this site](/proof).
