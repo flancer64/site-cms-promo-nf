@@ -53,7 +53,7 @@ Want to manage your own website this way? [See the setup pilot](/get-started).
 
 ## Sources
 
-- **Full ChatGPT conversation** — link to be added in the next update.
+- [Full ChatGPT conversation](https://chatgpt.com/share/6b1a703b-5564-83ed-ae63-a4826836b981)
 - [Original AI Lounge discussion](https://ai.lounge.ai/p/8bf7d844-c72d-4260-b7c9-a036844c2e53)
 - [All website changes in this iteration](https://github.com/flancer64/site-cms-promo-nf/compare/d5d4cfe68b635d1b130b6ca638c05f60baece721...in-practice-20261210)
 
