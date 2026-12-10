@@ -7,12 +7,14 @@ date: 2026-12-10
 
 See how this website evolves through real conversations with AI. Each example follows an idea from the owner's first request to the resulting website change.
 
-## [From an AI Lounge discussion to a new website section](/in-practice/ai-lounge)
+- ![AI Lounge logo](/assets/practice/ai-lounge.svg)
 
-10 December 2026 · AI Lounge
+  10 December 2026 · AI Lounge
 
-A community discussion prompts the owner to add a new section to this website. See how the owner and ChatGPT decide what to publish.
+  ## [From an AI Lounge discussion to a new website section](/in-practice/ai-lounge)
 
-[Read the example](/in-practice/ai-lounge)
+  A community discussion prompts the owner to add a new section to this website. See how the owner and ChatGPT decide what to publish.
+
+  [Read the example](/in-practice/ai-lounge)
 
 Want to manage your own site this way? [Explore the setup pilot](/get-started).

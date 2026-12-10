@@ -11,6 +11,7 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" href="/assets/teqfw-mark.png" type="image/png">
   <link rel="stylesheet" href="/assets/site.css">
+  {% if publication.metadata.title == 'In practice' or (canonicalUrl and '/in-practice/' in canonicalUrl) %}<link rel="stylesheet" href="/assets/in-practice.css">{% endif %}
   <script>
     try {
       const savedTheme = localStorage.getItem('site-theme');
@@ -71,7 +72,23 @@
         <span class="diagram-spark spark-two" aria-hidden="true">✦</span>
       </div>
       {% endif %}
+      {% if canonicalUrl and '/in-practice/' in canonicalUrl %}
+      {% set titleParts = publication.html.split('</h1>') %}
+      {% set offerParts = titleParts[1].split('<h2>Try it yourself</h2>') %}
+      {% set sourceParts = offerParts[1].split('<h2>Sources</h2>') %}
+      {% set storyParts = offerParts[0].split('<h2>') %}
+      <div class="practice-layout">
+        <header class="practice-heading">{{ (titleParts[0] + '</h1>') | safe }}</header>
+        <div class="practice-platform">{{ storyParts[0] | safe }}</div>
+        <div class="practice-narrative">
+          {% for section in storyParts %}{% if not loop.first %}{{ ('<h2>' + section) | replace('<blockquote>\n<p><strong>Website owner</strong>', '<blockquote class="practice-message practice-owner">\n<p><strong>Website owner</strong>') | replace('<blockquote>\n<p><strong>ChatGPT</strong>', '<blockquote class="practice-message practice-ai">\n<p><strong>ChatGPT</strong>') | safe }}{% endif %}{% endfor %}
+        </div>
+        <aside class="practice-sources">{{ ('<h2>Sources</h2>' + sourceParts[1]) | safe }}</aside>
+        <section class="practice-offer">{{ ('<h2>Try it yourself</h2>' + sourceParts[0]) | safe }}</section>
+      </div>
+      {% else %}
       {{ publication.html | safe }}
+      {% endif %}
     </article>
   </main>
   <footer class="site-footer">

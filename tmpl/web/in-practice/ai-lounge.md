@@ -5,6 +5,8 @@ date: 2026-12-10
 ---
 # From an AI Lounge discussion to a new website section
 
+![AI Lounge logo](/assets/practice/ai-lounge.svg)
+
 10 December 2026 · AI Lounge
 
 ## The idea
