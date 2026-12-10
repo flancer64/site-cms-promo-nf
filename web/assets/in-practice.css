@@ -13,7 +13,7 @@
 .page-practice-index .publication > p:first-of-type { max-width: 710px; }
 .page-practice-index .publication > ul {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 265px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, max(265px, calc((100% - 2rem) / 3))), 1fr));
   gap: 1rem;
   list-style: none;
   padding: 0;
@@ -50,8 +50,12 @@
 .page-practice-story .practice-offer a { font-weight: 700; }
 .page-practice-story .practice-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.15rem; align-items: start; }
 .page-practice-story .practice-heading { grid-area: heading; }
-.page-practice-story .practice-platform { grid-area: platform; display: flex; align-items: center; gap: .9rem; }
+.page-practice-story .practice-platform { grid-area: platform; display: grid; grid-template-columns: 76px minmax(0, 1fr); align-items: center; gap: .65rem .9rem; }
 .page-practice-story .practice-platform p { margin: 0; font-size: .86rem; }
+.page-practice-story .practice-platform p:nth-child(n+3) { grid-column: 1 / -1; }
+.page-practice-index .publication > ul img, .page-practice-story .practice-platform img { transition: opacity .15s ease; }
+.page-practice-index .publication > ul a:hover img, .page-practice-story .practice-platform a:hover img { opacity: .8; }
+.page-practice-index .publication > ul a:has(img), .page-practice-story .practice-platform a:has(img) { display: inline-block; border-radius: 6px; }
 .page-practice-story .practice-narrative { grid-area: narrative; min-width: 0; }
 .page-practice-story .practice-sources { grid-area: sources; }
 .page-practice-story .practice-offer { grid-area: offer; }
@@ -80,6 +84,17 @@
   font-size: .87rem; overflow-wrap: anywhere;
 }
 .page-practice-story .practice-sources h2 + ul li::before { display: none; }
+.page-practice-story .practice-sources h2 + ul li:first-child {
+  padding: .8rem .85rem;
+  margin: 0 0 .45rem;
+  border: 1px solid color-mix(in srgb, var(--orange) 35%, var(--line));
+  border-radius: 11px;
+  background: color-mix(in srgb, var(--orange) 8%, var(--surface));
+}
+.page-practice-story .practice-sources h2 + ul li:first-child strong,
+.page-practice-story .practice-sources h2 + ul li:first-child a {
+  display: block; font-size: .98rem; font-weight: 720; color: var(--orange-deep);
+}
 .page-practice-story .practice-sources p { font-size: .87rem; }
 .page-practice-story .practice-narrative blockquote {
   width: fit-content; max-width: 92%; margin: .75rem 0;

@@ -7,7 +7,7 @@ date: 2026-12-10
 
 See how this website evolves through real conversations with AI. Each example follows an idea from the owner's first request to the resulting website change.
 
-- ![AI Lounge logo](/assets/practice/ai-lounge.svg)
+- [![AI Lounge logo](/assets/practice/ai-lounge.svg)](https://ai.lounge.ai/)
 
   10 December 2026 · AI Lounge
 

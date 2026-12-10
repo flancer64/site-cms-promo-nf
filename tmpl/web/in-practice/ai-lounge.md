@@ -5,9 +5,11 @@ date: 2026-12-10
 ---
 # From an AI Lounge discussion to a new website section
 
-![AI Lounge logo](/assets/practice/ai-lounge.svg)
+[![AI Lounge logo](/assets/practice/ai-lounge.svg)](https://ai.lounge.ai/)
 
 10 December 2026 · AI Lounge
+
+A community for AI founders and builders to share experiences, discuss ideas and connect with others.
 
 ## The idea
 
@@ -51,8 +53,8 @@ Want to manage your own website this way? [See the setup pilot](/get-started).
 
 ## Sources
 
+- **Full ChatGPT conversation** — link to be added in the next update.
 - [Original AI Lounge discussion](https://ai.lounge.ai/p/8bf7d844-c72d-4260-b7c9-a036844c2e53)
-- Full ChatGPT conversation — link to be added in the next update.
-- GitHub change record — link to be added in the next update.
+- [All website changes in this iteration](https://github.com/flancer64/site-cms-promo-nf/compare/d5d4cfe68b635d1b130b6ca638c05f60baece721...in-practice-20261210)
 
 [All examples](/in-practice)
