@@ -205,9 +205,16 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--green); outline
 .page-how .publication h2:nth-of-type(3) + ul li::marker { color: var(--green); }
 .publication h2 + p a[href^="mailto:"] { display: inline-flex; align-items: center; gap: .5rem; padding: .95rem 1.3rem; color: #fffaf3; background: linear-gradient(110deg, var(--cta-from), var(--cta-to)); border-radius: 999px; font-size: .95rem; font-weight: 750; text-decoration: none; box-shadow: 0 8px 20px rgba(197, 83, 39, .2); }
 
-.site-footer { width: min(var(--page-width), calc(100% - 48px)); min-height: 72px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .78rem; }
-.site-footer a { color: var(--ink); font-weight: 650; text-decoration: none; }
-.site-footer a span { color: var(--orange); }
+.site-footer { width: min(var(--page-width), calc(100% - 48px)); margin: 0 auto; border-top: 1px solid var(--line); color: var(--muted); font-size: .78rem; }
+.footer-main { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.footer-main a { color: var(--ink); font-weight: 650; text-decoration: none; }
+.footer-main a span { color: var(--orange); }
+.footer-meta-links { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .5rem 1.25rem; padding: .8rem 0 1.2rem; border-top: 1px solid var(--line); }
+.footer-meta-links a { display: inline-flex; align-items: center; gap: .35rem; color: var(--muted); text-decoration: none; }
+.footer-meta-links a:hover { color: var(--ink); text-decoration: underline; }
+.footer-markdown-link::before, .footer-source-link::before { content: ""; width: 1em; height: 1em; flex: none; background-color: currentColor; mask: var(--footer-icon) center / contain no-repeat; }
+.footer-markdown-link { --footer-icon: url('/assets/icons/markdown.svg'); }
+.footer-source-link { --footer-icon: url('/assets/icons/github.svg'); }
 
 @media (max-width: 760px) {
   .site-header { width: min(var(--page-width), calc(100% - 32px)); min-height: auto; flex-wrap: wrap; gap: .7rem 1rem; padding: 1rem 0 .8rem; }
@@ -234,7 +241,8 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--green); outline
   .hero-diagram { min-height: 340px; }
   .publication h1 { font-size: clamp(2.55rem, 10vw, 4rem); }
   .publication h2 { margin-top: 2.6rem; }
-  .site-footer { width: calc(100% - 36px); flex-wrap: wrap; padding: 1.2rem 0; }
+  .site-footer { width: calc(100% - 36px); }
+  .footer-main { flex-wrap: wrap; padding: 1.2rem 0; }
   .page-offer .publication h2:first-of-type + p + p + p + p + ul { grid-template-columns: 1fr; }
   .page-home { padding-top: 1.65rem; }
 }

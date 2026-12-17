@@ -1,7 +1,7 @@
 # Information Architecture
 
 - Path: `ctx/docs/architecture/information.md`
-- Changed: `20261210`
+- Changed: `20261217`
 
 The public demonstration has complementary sections, progressing from possibility through understanding and evidence to action:
 
@@ -14,6 +14,8 @@ The public demonstration has complementary sections, progressing from possibilit
 | Get started | Explain the service deliverable, acceptance, price, payment, customer responsibilities, exclusions, and a usable contact method. |
 
 Each publication is understandable on its own to an AI agent, readable by people, and offers a clear path to the commercial offer. Minimal shared navigation connects the publications. Markdown is the common source for human-readable HTML and raw Markdown; do not maintain a separate agent-only content corpus. Routes follow the installed CMS conventions. Public discovery files (`robots.txt`, `llms.txt`, `sitemap.xml`) are derived from the current publication inventory through the CMS generator. The sitemap lists canonical HTML publications; `llms.txt` lists their Markdown representations. Public indexing is permitted.
+
+Every rendered publication provides secondary footer links to TeqCMS, its current Markdown representation, and the corresponding authored Markdown file in the public GitHub repository. Page-specific links derive from publication data; the footer does not displace the commercial navigation.
 
 The shared presentation is mobile-first and coherent on desktop, with recognizable branding, clear navigation and current-page indication. Warm orange and amber are primary accents, with restrained green from the original Tequila Framework family icon; use that original icon as both visible brand mark and favicon. Light and dark themes use readable contrast. The site initially follows the system theme and lets visitors choose a theme that persists across visits.
 

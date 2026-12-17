@@ -92,9 +92,16 @@
     </article>
   </main>
   <footer class="site-footer">
-    <span>Independent by design.</span>
-    <a href="/get-started">Explore the €100 pilot <span aria-hidden="true">↗</span></a>
-    <a href="https://company.lursoft.lv/en/f-lancer/40103303120">© SIA F. Lancer</a>
+    <div class="footer-main">
+      <span>Independent by design.</span>
+      <a href="/get-started">Explore the €100 pilot <span aria-hidden="true">↗</span></a>
+      <a href="https://company.lursoft.lv/en/f-lancer/40103303120">© SIA F. Lancer</a>
+    </div>
+    <nav class="footer-meta-links" aria-label="Publication technology and source">
+      <a href="https://cms.teqfw.com/">Powered by TeqCMS</a>
+      {% if markdownAlternateUrl %}<a class="footer-markdown-link" href="{{ markdownAlternateUrl }}" aria-label="Markdown — open this page as Markdown">Markdown</a>{% endif %}
+      <a class="footer-source-link" href="https://github.com/flancer64/site-cms-promo-nf/blob/main/tmpl/web/{% if publication.locale %}{{ publication.locale }}/{% endif %}{{ publication.route }}.md" aria-label="Source — open the authored Markdown source on GitHub">Source</a>
+    </nav>
   </footer>
 </body>
 </html>
